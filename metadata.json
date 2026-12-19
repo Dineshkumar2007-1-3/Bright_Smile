@@ -1,0 +1,8 @@
+{
+  "name": "BrightSmile Dental Clinic",
+  "description": "A modern, responsive dental clinic demonstration website with service browsing, dentist profiles, online demo appointment booking, patient testimonials, contact form, and a simulated admin dashboard powered by localStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
